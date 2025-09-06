@@ -1,0 +1,49 @@
+name: saratov_app
+description: Туристическое приложение для Саратова
+publish_to: 'none'
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_map: ^7.0.2
+  flutter_latlong: ^1.0.3
+  latlong2: ^0.9.1
+  geolocator: ^13.0.2
+  image_picker: ^0.8.4
+
+  cupertino_icons: ^1.0.6
+
+  provider: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+  - assets/mapBackground.png
+  - assets/avatar_placeholder.png
+  - assets/dostbutton.png
+  - assets/frame9.png
+  - assets/calach.png
+  - assets/item.jpg
+  fonts:
+    - family: PaluiSPDemo
+      fonts:
+        - asset: assets/fonts/PaluiSPDemo-Bold.otf
+    - family: GrandisExtended
+      fonts:
+        - asset: assets/fonts/GrandisExtended-Regular.ttf
+
